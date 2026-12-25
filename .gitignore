@@ -10,3 +10,6 @@ logs/
 # agent tooling (kept local; decide before publishing)
 AGENTS.md
 .claude/
+
+# demo recording (shared separately)
+demo/

@@ -15,6 +15,6 @@ services:
       - key: ANTHROPIC_API_KEY
         sync: false
       - key: CONSOLE_TOKEN
-        generateValue: true
+        value: ndr-demo-2026   # demo token, published in the README so reviewers can open the console
       - key: PHONE_SALT
         generateValue: true

@@ -6,7 +6,7 @@ they want, confirms it back, and writes the result to Dellivery's transport syst
 console shows every conversation, lets the desk take one over, and reports the metrics.
 
 Built for the India AI Open, Round 2 (FDE build). Discovery note: [docs/discovery.md](docs/discovery.md).
-Design: [docs/blueprint.md](docs/blueprint.md).
+Architecture: [ARCHITECTURE.md](ARCHITECTURE.md) (diagram, data model, trade-offs). Full design: [docs/blueprint.md](docs/blueprint.md).
 
 ## What it does
 - Polls the TMS for failed deliveries (NDRs) and opens a chat for each, with an opening message
@@ -138,6 +138,53 @@ overwritten by later runs; the files in `evals/results/` are from the final code
 - **Proof.** Every customer message, proposal, confirmation and TMS write is on an append-only
   timeline per shipment, shown in the console next to the TMS's own timeline.
 
+## Test logins
+There are no user accounts. The only credential is the ops console token, sent as `X-Console-Token`.
+
+| Where | Console URL | Token |
+|---|---|---|
+| Local | http://localhost:8000/console | the `CONSOLE_TOKEN` you set in `.env` (`.env.example` ships `change-me`) |
+| Live demo | `<live-url>/console` | `ndr-demo-2026` (demo only: the TMS sandbox holds test data, no real customers) |
+
+The customer chat page (`/chat/<conversation_id>`) and the two eval hooks need no login. The eval
+hooks take the TMS key in the request body.
+
+## Feature status
+| Feature | Status |
+|---|---|
+| Discovery note | Done: [docs/discovery.md](docs/discovery.md) |
+| Chat agent in English, Hinglish, Hindi, Tamil | Done. Hindi and Tamil wording not reviewed by a native speaker |
+| Re-attempt slot (today to +3 days, never Sunday) | Done |
+| Address fix with pincode check and landmark | Done |
+| Switch to prepaid | Done |
+| Confirmed return (RTO) | Done |
+| Confirm before any write | Done |
+| Idempotent TMS writes, safe when a response is lost | Done, tested against the fake TMS and the live sandbox |
+| Reminder on silence, then hand to ops | Done (one reminder) |
+| STOP opt-out | Done. Worded opt-outs depend on the LLM |
+| No promises (discount, refund, delivery time) | Done: replies are templates only |
+| PII masked in LLM prompts and logs; phone stored only as a salted hash | Done. The console shows name and address to the desk, behind the token |
+| Ops console: list, filters, chat view, takeover, timeline, metrics | Done |
+| Eval hooks with the exact required paths and shapes | Done, behind `EVAL_HOOKS=1` |
+| Tests and replay evals | Done: 868 tests; results in [evals/ITERATIONS.md](evals/ITERATIONS.md) |
+| Deployment | Render blueprint and Dockerfile included; the image was not built locally |
+| Real WhatsApp, voice calls, per-brand config, webhook receiver, console roles | Not built |
+
+## AI usage log
+This project was built with an AI coding assistant (Claude Code), working as a pair programmer
+under my direction and review.
+
+| Stage | What AI did | What I did |
+|---|---|---|
+| Requirements and discovery | Read the brief and pilot data, drafted the requirements and discovery note | Set the scope and time budget, questioned the problem framing (NDR against RTO cost) |
+| Design | Drafted the blueprint and low-level designs; ran independent design reviews | Asked for the human-in-the-loop, trap handling and technique review; chose rules-first over LLM-first; approved the blueprint |
+| Code | Wrote the TMS client, writer, engine, parsers, templates, API, UI and tests | Directed the slices; reviewing the code and the decisions listed in [docs/progress.md](docs/progress.md) |
+| Evaluation | Built the replay harness, wrote the variant sets, ran the iteration rounds | Reviewing the keep-or-revert calls in [evals/ITERATIONS.md](evals/ITERATIONS.md) |
+| Docs and demo | Drafted this README, ARCHITECTURE.md and the demo recording | Editing and sign-off |
+
+At run time the only AI in the product is Claude Haiku 5.5, used as a fallback intent parser. It
+never writes customer text and cannot trigger a TMS write.
+
 ## Known limits
 - **About 91% on unseen phrasings**, not 100%. What the agent cannot read is asked again and then
   handed to the desk; nothing is written without a confirmed proposal.
@@ -178,5 +225,6 @@ app/poller.py             NDR polling
 web/                      ops console and chat page (plain HTML and JS)
 tests/                    unit and flow tests, fake TMS
 evals/                    replay harness, variant sets, results, iteration log
+ARCHITECTURE.md           diagram, data model, trade-offs
 docs/                     discovery note, requirements, blueprint, contracts, low-level designs
 ```
