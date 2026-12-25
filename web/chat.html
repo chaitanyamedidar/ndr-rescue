@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery support chat</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="chat">
+  <div class="phone">
+    <header class="chat-head">
+      <h1>Delivery support</h1>
+      <p>Messages about your order delivery</p>
+    </header>
+    <p id="notice" class="chat-notice" role="alert" hidden></p>
+    <main id="messages" class="chat-log" role="log" aria-label="Messages" tabindex="0">
+      <p id="state" class="state">Loading chat...</p>
+    </main>
+    <p id="typing" class="typing" role="status" hidden>Sending, waiting for a reply...</p>
+    <p id="blocked" class="chat-blocked" role="status" hidden></p>
+    <form id="composer" class="chat-form">
+      <label for="box" class="sr-only">Type a message</label>
+      <textarea id="box" rows="1" maxlength="1000" placeholder="Type a message" disabled></textarea>
+      <button id="send" type="submit" class="btn" disabled>Send</button>
+    </form>
+  </div>
+  <script src="/static/chat.js"></script>
+</body>
+</html>

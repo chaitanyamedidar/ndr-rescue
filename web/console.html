@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delivery rescue console</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="console">
+  <header class="topbar">
+    <h1>Delivery rescue console</h1>
+    <p id="conn" class="conn" role="alert" hidden></p>
+    <button id="signout" type="button" class="btn" hidden>Change token</button>
+  </header>
+
+  <section id="token-panel" class="token-panel" aria-labelledby="token-h" hidden>
+    <h2 id="token-h" class="sr-only">Console token</h2>
+    <p id="token-msg">Enter the console token to load conversations.</p>
+    <form id="token-form" autocomplete="off">
+      <div class="field">
+        <label for="token-input">Console token</label>
+        <input id="token-input" type="password" required autocomplete="off">
+      </div>
+      <button type="submit" class="btn primary">Save token</button>
+    </form>
+  </section>
+
+  <section id="metrics" class="metrics" aria-labelledby="metrics-h">
+    <div class="metrics-head">
+      <h2 id="metrics-h">Metrics</h2>
+      <span id="m-context" class="muted small" role="status">Loading metrics...</span>
+      <label for="m-eval"><input id="m-eval" type="checkbox"> Include eval conversations</label>
+    </div>
+    <dl class="tiles">
+      <div class="tile"><dt>Contacted</dt><dd id="m-contacted">-</dd></div>
+      <div class="tile"><dt>Replied</dt><dd id="m-replied">-</dd></div>
+      <div class="tile"><dt>Resolved</dt><dd id="m-resolved">-</dd></div>
+      <div class="tile"><dt>Rescued</dt><dd id="m-rescued">-</dd></div>
+      <div class="tile"><dt>Rescued % of contacted</dt><dd id="m-rescued-pct">-</dd></div>
+      <div class="tile"><dt>Median time to resolve</dt><dd id="m-median">-</dd></div>
+      <div class="tile" id="t-needs-ops"><dt>Needs ops, open</dt><dd id="m-needs-ops">-</dd></div>
+      <div class="tile" id="t-pending"><dt>Pending writes</dt><dd id="m-pending">-</dd></div>
+      <div class="tile"><dt>Cost per rescue (INR)</dt><dd id="m-cost">-</dd></div>
+    </dl>
+  </section>
+
+  <main class="cols">
+    <section class="col list" aria-labelledby="list-h">
+      <h2 id="list-h">Conversations</h2>
+      <form id="filters" class="filters">
+        <div class="wide">
+          <label for="f-awb">Search AWB</label>
+          <input id="f-awb" type="search" placeholder="e.g. DLV8779100000" autocomplete="off">
+        </div>
+        <div>
+          <label for="f-status">Status</label>
+          <select id="f-status">
+            <option value="">All statuses</option>
+            <option value="needs_ops">Needs ops</option>
+            <option value="human">Human</option>
+            <option value="awaiting_reply">Awaiting reply</option>
+            <option value="awaiting_confirm">Awaiting confirm</option>
+            <option value="resolved">Resolved</option>
+            <option value="closed">Closed</option>
+            <option value="opted_out">Opted out</option>
+          </select>
+        </div>
+        <div>
+          <label for="f-language">Language</label>
+          <select id="f-language">
+            <option value="">All languages</option>
+            <option value="en">English</option>
+            <option value="hinglish">Hinglish</option>
+            <option value="hi">Hindi</option>
+            <option value="ta">Tamil</option>
+          </select>
+        </div>
+        <div class="wide">
+          <label for="f-reason">Reason</label>
+          <select id="f-reason">
+            <option value="">All reasons</option>
+          </select>
+        </div>
+      </form>
+      <div class="list-summary">
+        <span id="list-count" class="count" role="status"></span>
+        <span id="list-needs" class="badge st-needs_ops" hidden></span>
+        <button id="f-clear" type="button" class="btn" hidden>Clear filters</button>
+      </div>
+      <p id="list-state" class="state">Loading conversations...</p>
+      <ul id="conv-list" class="conv-list" aria-label="Conversations, needs ops first"></ul>
+    </section>
+
+    <section class="col detail" aria-labelledby="detail-h">
+      <h2 id="detail-h">Conversation</h2>
+      <p id="detail-state" class="state">Select a conversation from the list to see its messages.</p>
+      <div id="detail-body" class="detail-body" hidden>
+        <div class="detail-head">
+          <div class="detail-title">
+            <strong id="d-awb"></strong>
+            <span id="d-status" class="badge"></span>
+            <a id="d-chatlink" href="#" target="_blank" rel="noopener">Open customer chat</a>
+          </div>
+          <dl class="facts">
+            <div><dt>Brand</dt><dd id="d-brand"></dd></div>
+            <div><dt>Reason</dt><dd id="d-reason"></dd></div>
+            <div><dt>Language</dt><dd id="d-language"></dd></div>
+            <div><dt>Customer</dt><dd id="d-name"></dd></div>
+            <div><dt>Address</dt><dd id="d-address"></dd></div>
+            <div><dt>Open proposal</dt><dd id="d-proposal"></dd></div>
+            <div><dt>Next attempt</dt><dd id="d-next"></dd></div>
+            <div><dt>Last write</dt><dd><span id="d-write"></span> <span id="d-write-badge" class="badge" hidden></span></dd></div>
+            <div><dt>Attention</dt><dd id="d-attn"></dd></div>
+          </dl>
+        </div>
+        <div id="banners" role="status">
+          <p id="b-human" class="banner human" hidden></p>
+          <p id="b-opted" class="banner opted" hidden>Customer opted out (STOP). No further messages can be sent to them.</p>
+          <p id="b-pending" class="banner pending" hidden></p>
+          <p id="b-unknown" class="banner unknown" hidden></p>
+        </div>
+        <div id="d-messages" class="log" role="log" aria-label="Messages" tabindex="0"></div>
+        <div class="actions">
+          <button id="takeover" type="button" class="btn danger">Take over</button>
+          <button id="release" type="button" class="btn" hidden>Release to bot</button>
+          <span id="action-error" class="error-text" role="alert"></span>
+        </div>
+        <form id="composer" class="composer">
+          <div class="field">
+            <label for="box">Message to customer</label>
+            <textarea id="box" rows="2" maxlength="2000" disabled></textarea>
+          </div>
+          <button id="send" type="submit" class="btn primary" disabled>Send</button>
+        </form>
+        <p id="hint" class="hint"></p>
+      </div>
+    </section>
+
+    <section class="col timeline" aria-labelledby="tl-h">
+      <div class="col-head">
+        <h2 id="tl-h">Shipment timeline</h2>
+        <button id="tl-refresh" type="button" class="btn" disabled>Refresh</button>
+      </div>
+      <p id="tl-meta" class="tl-meta" hidden></p>
+      <p id="tl-state" class="state">Open a conversation to see every event for its shipment.</p>
+      <ol id="tl-list" class="tl-list"></ol>
+    </section>
+  </main>
+
+  <script src="/static/console.js"></script>
+</body>
+</html>
