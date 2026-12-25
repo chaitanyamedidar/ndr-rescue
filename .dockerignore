@@ -1,0 +1,11 @@
+.venv
+.env
+pack
+logs
+*.db
+*.db-*
+__pycache__
+.pytest_cache
+evals/results
+tests
+docs
