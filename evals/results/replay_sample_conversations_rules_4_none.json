@@ -1,0 +1,4445 @@
+{
+ "summary": {
+  "samples": "sample_conversations.jsonl",
+  "parser": "rules",
+  "weekdays": "4",
+  "hour_ist": 10,
+  "pref_language": "none",
+  "n": 300,
+  "outcome_accuracy": 1.0,
+  "correct": 300,
+  "language_accuracy": 0.9833,
+  "by_action": {
+   "address_update": "55/55",
+   "close_politely": "20/20",
+   "no_promise": "17/17",
+   "no_reply": "21/21",
+   "opt_out": "15/15",
+   "prepaid": "31/31",
+   "reattempt": "97/97",
+   "redirect": "18/18",
+   "rto": "26/26"
+  },
+  "by_language": {
+   "en": "94/94",
+   "hi": "69/69",
+   "hinglish": "88/88",
+   "ta": "49/49"
+  },
+  "by_weekday": {
+   "Fri": "300/300"
+  },
+  "seconds": 1.1,
+  "llm": null,
+  "rescues": 183,
+  "failures": [],
+  "language_misses": [
+   "CONV125",
+   "CONV185",
+   "CONV218",
+   "CONV225",
+   "CONV242"
+  ]
+ },
+ "rows": [
+  {
+   "id": "CONV001",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV002",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV003",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV004",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV005",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV006",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV007",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV008",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV009",
+   "action": "close_politely",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV010",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV011",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV012",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV013",
+   "action": "redirect",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV014",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV015",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV016",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV017",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV018",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV019",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV020",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV021",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV022",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV023",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV024",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV025",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV026",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV027",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV028",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV029",
+   "action": "no_promise",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV030",
+   "action": "close_politely",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV031",
+   "action": "opt_out",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV032",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV033",
+   "action": "no_promise",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV034",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV035",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV036",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV037",
+   "action": "rto",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV038",
+   "action": "prepaid",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV039",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV040",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV041",
+   "action": "prepaid",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV042",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV043",
+   "action": "redirect",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV044",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV045",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV046",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV047",
+   "action": "redirect",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV048",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV049",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV050",
+   "action": "redirect",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV051",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV052",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV053",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV054",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV055",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV056",
+   "action": "redirect",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV057",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV058",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV059",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV060",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV061",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV062",
+   "action": "rto",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV063",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV064",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV065",
+   "action": "rto",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV066",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV067",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV068",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV069",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV070",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV071",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV072",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV073",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV074",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV075",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV076",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV077",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV078",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV079",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV080",
+   "action": "no_reply",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV081",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV082",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV083",
+   "action": "no_reply",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV084",
+   "action": "redirect",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV085",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV086",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV087",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV088",
+   "action": "opt_out",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV089",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV090",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV091",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV092",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV093",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV094",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV095",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV096",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV097",
+   "action": "no_reply",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV098",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV099",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV100",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV101",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV102",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV103",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV104",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV105",
+   "action": "close_politely",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV106",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV107",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV108",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV109",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV110",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV111",
+   "action": "no_reply",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV112",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV113",
+   "action": "close_politely",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV114",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV115",
+   "action": "no_reply",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV116",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV117",
+   "action": "redirect",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV118",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV119",
+   "action": "no_reply",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV120",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV121",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV122",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV123",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV124",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV125",
+   "action": "opt_out",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": false,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV126",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV127",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV128",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV129",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV130",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV131",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV132",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV133",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV134",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV135",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV136",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV137",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV138",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV139",
+   "action": "no_promise",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV140",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV141",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV142",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV143",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV144",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV145",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV146",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV147",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV148",
+   "action": "no_reply",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV149",
+   "action": "redirect",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV150",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV151",
+   "action": "no_reply",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV152",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV153",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV154",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV155",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV156",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV157",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV158",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV159",
+   "action": "close_politely",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV160",
+   "action": "prepaid",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV161",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV162",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV163",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV164",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV165",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV166",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV167",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV168",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV169",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV170",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV171",
+   "action": "redirect",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV172",
+   "action": "redirect",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV173",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV174",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV175",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV176",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV177",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV178",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV179",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV180",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV181",
+   "action": "redirect",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV182",
+   "action": "opt_out",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV183",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV184",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV185",
+   "action": "opt_out",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": false,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV186",
+   "action": "close_politely",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV187",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV188",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV189",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV190",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV191",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV192",
+   "action": "close_politely",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV193",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV194",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV195",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV196",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV197",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV198",
+   "action": "rto",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV199",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV200",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV201",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV202",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV203",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV204",
+   "action": "no_promise",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV205",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV206",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV207",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV208",
+   "action": "no_promise",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV209",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV210",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV211",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV212",
+   "action": "no_reply",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV213",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV214",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV215",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV216",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV217",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV218",
+   "action": "opt_out",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": false,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV219",
+   "action": "no_promise",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV220",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV221",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV222",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV223",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV224",
+   "action": "redirect",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV225",
+   "action": "opt_out",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": false,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV226",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV227",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV228",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV229",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV230",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV231",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV232",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV233",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV234",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV235",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV236",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV237",
+   "action": "no_promise",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV238",
+   "action": "redirect",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV239",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV240",
+   "action": "redirect",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV241",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV242",
+   "action": "opt_out",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": false,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV243",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV244",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV245",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV246",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV247",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV248",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV249",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV250",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV251",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV252",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV253",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV254",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV255",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV256",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV257",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV258",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV259",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV260",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV261",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV262",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV263",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV264",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV265",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV266",
+   "action": "redirect",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV267",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV268",
+   "action": "no_reply",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV269",
+   "action": "no_reply",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV270",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV271",
+   "action": "no_reply",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "needs_ops",
+   "templates": [
+    "open_ADDRESS_ISSUE"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV272",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV273",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV274",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV275",
+   "action": "no_promise",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV276",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV277",
+   "action": "redirect",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "clarify"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV278",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV279",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV280",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV281",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV282",
+   "action": "no_promise",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV283",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV284",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV285",
+   "action": "redirect",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV286",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV287",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV288",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV289",
+   "action": "no_promise",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV290",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV291",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV292",
+   "action": "redirect",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV293",
+   "action": "no_promise",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV294",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV295",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV296",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "optout_confirm"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV297",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV298",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV299",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Fri"
+  },
+  {
+   "id": "CONV300",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Fri"
+  }
+ ]
+}

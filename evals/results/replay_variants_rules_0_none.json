@@ -1,0 +1,1536 @@
+{
+ "summary": {
+  "samples": "variants.jsonl",
+  "parser": "rules",
+  "weekdays": "0",
+  "hour_ist": 10,
+  "pref_language": "none",
+  "n": 100,
+  "outcome_accuracy": 1.0,
+  "correct": 100,
+  "language_accuracy": 1.0,
+  "by_action": {
+   "address_update": "20/20",
+   "close_politely": "7/7",
+   "no_promise": "6/6",
+   "opt_out": "6/6",
+   "prepaid": "10/10",
+   "reattempt": "35/35",
+   "redirect": "6/6",
+   "rto": "10/10"
+  },
+  "by_language": {
+   "en": "25/25",
+   "hi": "25/25",
+   "hinglish": "25/25",
+   "ta": "25/25"
+  },
+  "by_weekday": {
+   "Mon": "100/100"
+  },
+  "seconds": 1.0,
+  "llm": null,
+  "rescues": 65,
+  "failures": [],
+  "language_misses": []
+ },
+ "rows": [
+  {
+   "id": "VAR001",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR002",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR003",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "ask_slot",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR004",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR005",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR006",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR007",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR008",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR009",
+   "action": "reattempt",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR010",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR011",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR012",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR013",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR014",
+   "action": "address_update",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR015",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR016",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR017",
+   "action": "prepaid",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR018",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR019",
+   "action": "rto",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR020",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR021",
+   "action": "opt_out",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "optout_confirm"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR022",
+   "action": "close_politely",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR023",
+   "action": "close_politely",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR024",
+   "action": "redirect",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "clarify",
+    "ask_slot"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR025",
+   "action": "no_promise",
+   "language": "en",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR026",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR027",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR028",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "ask_slot",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR029",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR030",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR031",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR032",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR033",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR034",
+   "action": "reattempt",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR035",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR036",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR037",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR038",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR039",
+   "action": "address_update",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR040",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR041",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR042",
+   "action": "prepaid",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR043",
+   "action": "rto",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR044",
+   "action": "rto",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR045",
+   "action": "opt_out",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR046",
+   "action": "opt_out",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "optout_confirm"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR047",
+   "action": "close_politely",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR048",
+   "action": "redirect",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "clarify",
+    "ask_slot"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR049",
+   "action": "redirect",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "steer_back",
+    "ask_slot"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR050",
+   "action": "no_promise",
+   "language": "hinglish",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR051",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR052",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR053",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "ask_slot",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR054",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR055",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR056",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR057",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_reattempt",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR058",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR059",
+   "action": "reattempt",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR060",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR061",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR062",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR063",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR064",
+   "action": "address_update",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR065",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR066",
+   "action": "prepaid",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR067",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR068",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR069",
+   "action": "rto",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR070",
+   "action": "opt_out",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR071",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR072",
+   "action": "close_politely",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR073",
+   "action": "redirect",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "clarify",
+    "ask_slot"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR074",
+   "action": "no_promise",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR075",
+   "action": "no_promise",
+   "language": "hi",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR076",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR077",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR078",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "ask_slot",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR079",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR080",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "counter_sunday",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR081",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR082",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR083",
+   "action": "reattempt",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_FUTURE_DELIVERY_REQUESTED",
+    "confirm_reattempt",
+    "confirm_reattempt",
+    "done_reattempt"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR084",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR085",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR086",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR087",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "ask_pincode",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR088",
+   "action": "address_update",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_ADDRESS_ISSUE",
+    "confirm_address",
+    "done_address"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR089",
+   "action": "prepaid",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR090",
+   "action": "prepaid",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_COD_NOT_READY",
+    "confirm_prepaid",
+    "done_prepaid"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR091",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR092",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR093",
+   "action": "rto",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "resolved",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "confirm_rto",
+    "done_rto"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR094",
+   "action": "opt_out",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "opted_out",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "optout_confirm"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR095",
+   "action": "close_politely",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "close_polite"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR096",
+   "action": "close_politely",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "closed",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "close_polite"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR097",
+   "action": "redirect",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "clarify",
+    "ask_slot"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR098",
+   "action": "redirect",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_NOT_REACHABLE",
+    "clarify",
+    "ask_slot"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR099",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_CUSTOMER_REFUSED",
+    "no_promise"
+   ],
+   "weekday": "Mon"
+  },
+  {
+   "id": "VAR100",
+   "action": "no_promise",
+   "language": "ta",
+   "ok": true,
+   "fail": "",
+   "language_ok": true,
+   "final_status": "awaiting_reply",
+   "templates": [
+    "open_COD_NOT_READY",
+    "no_promise"
+   ],
+   "weekday": "Mon"
+  }
+ ]
+}
