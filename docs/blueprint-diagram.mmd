@@ -1,0 +1,34 @@
+flowchart TD
+  TMS[("TMS sandbox")] -->|"poll NDR feed, 50 per page"| POLL["Poller"]
+  HOOK["Eval hook: start conversation"] --> START
+  POLL --> START["Start conversation: opening message by reason code"]
+  START --> DB[("SQLite: conversations, messages, events, writes")]
+  CUST["Customer: web chat or eval hook"] -->|"message"| GUARD{"STOP, opted out, human has it, or closed?"}
+  GUARD -->|"STOP"| OPT["TMS opt-out, one confirmation, close"]
+  GUARD -->|"human or closed"| SILENT["Store only, no reply"]
+  GUARD -->|"agent"| RULES{"Rule-based parser on the raw text, in our process: sure of the meaning?"}
+  RULES -->|"sure"| FSM{"State machine in code"}
+  RULES -->|"unsure, and no address involved"| MASK["Mask PII: digits, name, phone, address"]
+  MASK --> NLU["LLM structured output, same schema"]
+  NLU --> FSM
+  NLU -->|"LLM error, timeout or no key"| UNCLEAR["Treated as unclear: ask again, then ops"]
+  UNCLEAR --> FSM
+  FSM -->|"slot, address, prepaid or RTO proposed"| VALID{"Validate: date window, Sunday, pincode"}
+  VALID -->|"missing part or bad pincode"| ASK["Ask for that part only, draft kept, max 2 tries, then ops"]
+  VALID -->|"Sunday, past slot or outside window"| COUNTER["Counter-propose next valid day, same slot"]
+  COUNTER --> CONFIRM
+  VALID -->|"ok"| CONFIRM["Confirm back to customer, proposal stored with a revision number"]
+  CONFIRM -->|"yes to that proposal"| PRE{"Lock shipment, read it: still open, not RTO, not opted out, date still valid?"}
+  PRE -->|"shipment already matches"| DONE
+  PRE -->|"no"| OPS["Hand to ops with the reason"]
+  PRE -->|"yes"| INTENT["Save write intent, then TMS write with key that includes the revision"]
+  INTENT -->|"5xx or timeout"| RETRY["Retry same key with backoff, then read shipment to verify"]
+  RETRY --> INTENT
+  INTENT -->|"422"| ASK
+  INTENT --> DONE["Reply, status resolved, timeline event"]
+  DONE -->|"customer changes mind"| FSM
+  FSM -->|"insult"| CLOSE["Polite close with ops contact, no write"]
+  FSM -->|"off-topic or discount ask"| STEER["Steer back, no promise"]
+  TIMER["Reminder sweep: due time read from DB"] -->|"no reply"| REM["One reminder, then status needs_ops"]
+  DB --> CONSOLE["Ops console: list, filters, chat view, takeover, metrics"]
+  CONSOLE -->|"takeover or agent message"| DB
