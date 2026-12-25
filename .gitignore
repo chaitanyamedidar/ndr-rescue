@@ -1,0 +1,12 @@
+.env
+pack/
+__pycache__/
+.venv/
+*.db
+*.db-*
+logs/
+.pytest_cache/
+
+# agent tooling (kept local; decide before publishing)
+AGENTS.md
+.claude/
